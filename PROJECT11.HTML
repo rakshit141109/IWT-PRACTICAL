@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style12.css">
+</head>
+
+<body>
+
+<header>
+    <p class="tagline">STUDENT PROFILE PORTAL</p>
+    <h1>My Student Profile</h1>
+    <p>Learning Today, Leading Tomorrow</p>
+</header>
+
+<nav>
+    <a href="#profile">Profile</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="profile" class="profile-card">
+    <div class="avatar">AP</div>
+
+    <div class="profile-info">
+        <h2 id="student-name">Arjun Patel</h2>
+        <p class="course">B.Tech Computer Science Engineering</p>
+        <p>
+            I am a passionate student interested in programming,
+            web development, technology and problem-solving.
+            My goal is to develop practical skills and create
+            useful digital solutions.
+        </p>
+        <span class="status" data-status="active">
+            Active Student
+        </span>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <h2>Technical Skills</h2>
+
+    <div class="cards">
+        <article class="card">
+            <h3>HTML</h3>
+            <p>Creating structured webpages using semantic elements.</p>
+            <p class="level">Level: Intermediate</p>
+        </article>
+
+        <article class="card">
+            <h3>CSS</h3>
+            <p>Styling webpages with selectors, layouts and colors.</p>
+            <p class="level">Level: Beginner</p>
+        </article>
+
+        <article class="card">
+            <h3>C Programming</h3>
+            <p>Learning variables, loops, arrays and functions.</p>
+            <p class="level">Level: Beginner</p>
+        </article>
+    </div>
+</section>
+
+<section id="education" class="section">
+    <h2>Academic Details</h2>
+
+    <table>
+        <tr>
+            <th>Qualification</th>
+            <th>Specialization</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>Class XII</td>
+            <td>Science</td>
+            <td>Completed</td>
+        </tr>
+        <tr>
+            <td>B.Tech</td>
+            <td>Computer Science</td>
+            <td>Currently Pursuing</td>
+        </tr>
+    </table>
+
+    <p class="note">
+        Academic learning combined with practical projects
+        helps develop strong technical foundations.
+    </p>
+</section>
+
+<section id="achievements" class="section">
+    <h2>Achievements and Interests</h2>
+
+    <div class="cards">
+        <article class="card">
+            <h3>Academic Growth</h3>
+            <p>Regular practice of programming and technical concepts.</p>
+        </article>
+
+        <article class="card">
+            <h3>Creative Activities</h3>
+            <p>Interest in music, photography and creative design.</p>
+        </article>
+
+        <article class="card">
+            <h3>Teamwork</h3>
+            <p>Participating in group tasks and collaborative projects.</p>
+        </article>
+    </div>
+
+    <h3>Personal Interests</h3>
+    <ul class="interest-list">
+        <li>Web design and development</li>
+        <li>Learning new programming languages</li>
+        <li>Playing sports and listening to music</li>
+        <li>Exploring new technology</li>
+    </ul>
+</section>
+
+<section id="contact" class="section contact">
+    <h2>Contact Me</h2>
+    <p>
+        Use the form below to send an academic enquiry
+        or discuss a collaborative project.
+    </p>
+
+    <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+               placeholder="Enter your email">
+
+        <label for="interest">Area of Interest</label>
+        <select id="interest">
+            <option>Web Development</option>
+            <option>Programming</option>
+            <option>Technology Projects</option>
+            <option>Other</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"
+                  placeholder="Write your message"></textarea>
+
+        <button type="button">Submit Enquiry</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <h3>Student Profile Portal</h3>
+    <p>Learn • Create • Improve • Achieve</p>
+    <p>© 2026 Student Profile | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+
+
+Style.css
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #26364a;
+    background-color: #f1f5f9;
+    line-height: 1.7;
+}
+
+h2 {
+    color: #173b63;
+    border-bottom: 3px solid #168566;
+    padding-bottom: 8px;
+}
+
+header {
+    background: linear-gradient(120deg, #173b63, #287b91);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 5px;
+}
+
+.tagline {
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    background-color: #102b47;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #287b91;
+    border-radius: 6px;
+}
+
+/* Class Selector */
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    border: 1px solid #d5e0eb;
+}
+
+/* Combined Selector */
+.profile-card p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.avatar {
+    min-width: 120px;
+    height: 120px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: #dceeff;
+    color: #173b63;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+/* ID Selector */
+#student-name {
+    color: #168566;
+    font-size: 30px;
+    margin: 0;
+}
+
+.course {
+    font-weight: bold;
+    color: #287b91;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    background-color: #dff6ec;
+    color: #176b55;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Attribute Selector */
+[data-status="active"] {
+    border: 1px solid #168566;
+}
+
+input[type="email"] {
+    background-color: #f0f8ff;
+    border-left: 4px solid #287b91;
+}
+
+/* Specificity Demonstration */
+p {
+    color: #43536a;
+}
+
+.note {
+    color: #a04b17;
+}
+
+#education .note {
+    color: #176b55;
+    font-weight: bold;
+}
+
+/* Main Layout */
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.section {
+    background-color: white;
+    padding: 28px;
+    border: 1px solid #dce5ef;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* Grid Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.card {
+    padding: 20px;
+    background-color: #f7fafc;
+    border: 1px solid #d5e0eb;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #168566;
+}
+
+.level {
+    font-size: 14px;
+    font-weight: bold;
+    color: #287b91;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 13px;
+    text-align: left;
+    border: 1px solid #cbd8e5;
+}
+
+th {
+    color: white;
+    background-color: #173b63;
+}
+
+tr:nth-child(even) {
+    background-color: #eef5fa;
+}
+
+.interest-list li {
+    margin: 8px 0;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #b9c8d8;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #287b91;
+}
+
+button {
+    margin-top: 18px;
+    padding: 12px 22px;
+    background-color: #173b63;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #287b91;
+}
+
+footer {
+    background-color: #102b47;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 750px) {
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section, .profile-card {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
