@@ -1,0 +1,142 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <h1 align="center">Chitkara University</h1>
+  <h2 align="center">Student Registration Form</h2>
+  <p align="center">Rajpura, Punjab, India - 140401 | Session 2026-27</p>
+  <hr>
+
+  <form action="#" method="post">
+
+    <!-- Personal details -->
+    <fieldset>
+      <legend><b>Personal Details</b></legend>
+      <table width="100%" cellpadding="5">
+        <tbody><tr>
+          <td width="25%">Full Name:</td>
+          <td><input type="text" name="fullname" size="68" placeholder="Enter your full name"></td>
+        </tr>
+        <tr>
+          <td>Father's Name:</td>
+          <td><input type="text" name="father" size="68" placeholder="Enter father's name"></td>
+        </tr>
+        <tr>
+          <td>Date of Birth:</td>
+          <td><input type="date" name="dob"></td>
+        </tr>
+        <tr>
+          <td>Gender:</td>
+          <td>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other
+          </td>
+        </tr>
+        <tr>
+          <td>Email:</td>
+          <td><input type="text" name="email" size="68" placeholder="example@gmail.com"></td>
+        </tr>
+        <tr>
+          <td>Mobile Number:</td>
+          <td><input type="text" name="mobile" size="68" placeholder="10 digit mobile number"></td>
+        </tr>
+      </tbody></table>
+    </fieldset>
+
+    <!-- Account details -->
+    <fieldset>
+      <legend><b>Account Details</b></legend>
+      <table width="100%" cellpadding="5">
+        <tbody><tr>
+          <td width="25%">Username:</td>
+          <td><input type="text" name="username" size="68"></td>
+        </tr>
+        <tr>
+          <td>Password:</td>
+          <td><input type="password" name="pass" size="68"></td>
+        </tr>
+        <tr>
+          <td>Confirm Password:</td>
+          <td><input type="password" name="cpass" size="68"></td>
+        </tr>
+      </tbody></table>
+    </fieldset>
+
+    <!-- Course details -->
+    <fieldset>
+      <legend><b>Course Details</b></legend>
+      <table width="100%" cellpadding="5">
+        <tbody><tr>
+          <td width="25%">Programme:</td>
+          <td>
+            <select name="programme">
+              <option>B.E. (CSE)</option>
+              <option>B.E. (ECE)</option>
+              <option>B.E. (Mechanical)</option>
+              <option>B.E. (Civil)</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Semester:</td>
+          <td>
+            <select name="semester">
+              <option>1st</option>
+              <option>2nd</option>
+              <option>3rd</option>
+              <option>4th</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Mode of Study:</td>
+          <td>
+            <input type="radio" name="mode" value="day"> Day Scholar
+            <input type="radio" name="mode" value="hostel"> Hostel
+          </td>
+        </tr>
+        <tr>
+          <td>Interests:</td>
+          <td>
+            <input type="checkbox" name="interest" value="coding"> Coding
+            <input type="checkbox" name="interest" value="sports"> Sports
+            <input type="checkbox" name="interest" value="music"> Music
+            <input type="checkbox" name="interest" value="reading"> Reading
+          </td>
+        </tr>
+      </tbody></table>
+    </fieldset>
+
+    <!-- Address and comments -->
+    <fieldset>
+      <legend><b>Address and Other Information</b></legend>
+      <table width="100%" cellpadding="5">
+        <tbody><tr>
+          <td width="25%" valign="top">Address:</td>
+          <td><textarea name="address" rows="4" cols="75" placeholder="Enter your full address"></textarea></td>
+        </tr>
+        <tr>
+          <td valign="top">Why do you want to join?</td>
+          <td><textarea name="reason" rows="4" cols="75"></textarea></td>
+        </tr>
+      </tbody></table>
+    </fieldset>
+
+    <!-- Declaration and buttons -->
+    <p>
+      <input type="checkbox" name="agree"> I declare that the above information is correct.
+    </p>
+    <p align="center">
+      <button type="submit">Register</button>
+      <button type="reset">Reset</button>
+      <input type="button" value="Cancel">
+    </p>
+
+  </form>
+  <hr>
+  <p align="center"><small>© 2026 Chitkara University | <a href="https://www.chitkara.edu.in" target="_blank">www.chitkara.edu.in</a></small></p>
+
+</body></html>
