@@ -1,0 +1,501 @@
+PROGRAM:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Services</title>
+    <link rel="stylesheet" href="style13.css">
+</head>
+
+<body>
+
+<header>
+    <p class="tagline">CAMPUS CONNECT | STUDENT SERVICES</p>
+    <h1>Campus Services Centre</h1>
+    <p>Everything You Need to Learn, Grow and Succeed</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+<section id="home" class="hero">
+    <div>
+        <h2>Welcome to Campus Services</h2>
+        <p>
+            Our Campus Services Centre provides students with
+            academic assistance, technical support, career
+            guidance and useful learning facilities.
+        </p>
+        <p>
+            Explore the available services and discover resources
+            that make your college journey easier and more productive.
+        </p>
+        <a href="#services" class="button">Explore Services</a>
+    </div>
+
+    <div class="hero-box">
+        <span>🎓</span>
+        <h2>Student First</h2>
+        <p>Support, learning and opportunities in one place.</p>
+    </div>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Main Services</h2>
+    <p>
+        Explore the different facilities available to help students
+        with their academic, technical and professional needs.
+    </p>
+
+    <div class="cards">
+        <article class="service-card">
+            <div class="icon">📚</div>
+            <h3>Digital Library</h3>
+            <p>
+                Access books, reference materials, research papers
+                and digital learning resources for your subjects.
+            </p>
+            <ul>
+                <li>Online study materials</li>
+                <li>Quiet study spaces</li>
+                <li>Academic references</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn More</a>
+        </article>
+
+        <article class="service-card">
+            <div class="icon">💻</div>
+            <h3>Technical Support</h3>
+            <p>
+                Get assistance with student accounts, internet
+                connectivity, laboratory systems and learning tools.
+            </p>
+            <ul>
+                <li>Computer lab assistance</li>
+                <li>Wi-Fi troubleshooting</li>
+                <li>Software guidance</li>
+            </ul>
+            <a href="#contact" class="service-link">Get Support</a>
+        </article>
+
+        <article class="service-card">
+            <div class="icon">🧭</div>
+            <h3>Career Centre</h3>
+            <p>
+                Prepare for future opportunities through skill
+                development, career planning and interview practice.
+            </p>
+            <ul>
+                <li>Resume preparation</li>
+                <li>Mock interviews</li>
+                <li>Internship guidance</li>
+            </ul>
+            <a href="#contact" class="service-link">Explore Careers</a>
+        </article>
+    </div>
+</section>
+
+<section id="facilities" class="section">
+    <h2>Additional Campus Facilities</h2>
+
+    <div class="facility-list">
+        <div class="facility">
+            <h3>🏅 Sports Centre</h3>
+            <p>
+                Participate in indoor and outdoor sports to maintain
+                fitness, discipline and teamwork.
+            </p>
+        </div>
+
+        <div class="facility">
+            <h3>🎭 Cultural Activities</h3>
+            <p>
+                Join music, dance, photography and student clubs
+                to explore creative interests.
+            </p>
+        </div>
+
+        <div class="facility">
+            <h3>👥 Student Help Desk</h3>
+            <p>
+                Receive information about college facilities,
+                student services and general campus procedures.
+            </p>
+        </div>
+
+        <div class="facility">
+            <h3>🔬 Innovation Lab</h3>
+            <p>
+                Develop practical skills through experiments,
+                collaborative projects and technical workshops.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="benefits" class="section benefits">
+    <h2>Why Use Campus Services?</h2>
+
+    <div class="benefit-grid">
+        <div>
+            <h3>Better Learning</h3>
+            <p>Find academic resources and strengthen your concepts.</p>
+        </div>
+
+        <div>
+            <h3>Save Time</h3>
+            <p>Locate useful facilities and support services quickly.</p>
+        </div>
+
+        <div>
+            <h3>Build Skills</h3>
+            <p>Improve technical, communication and teamwork skills.</p>
+        </div>
+
+        <div>
+            <h3>Plan Your Future</h3>
+            <p>Prepare for internships, projects and career opportunities.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <h2>Contact the Services Centre</h2>
+    <p>
+        Send an enquiry to learn more about the facilities
+        and services available to students.
+    </p>
+
+    <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your full name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+               placeholder="Enter your email">
+
+        <label for="service">Select a Service</label>
+        <select id="service">
+            <option>Digital Library</option>
+            <option>Technical Support</option>
+            <option>Career Centre</option>
+            <option>Sports Centre</option>
+            <option>Student Help Desk</option>
+        </select>
+
+        <label for="message">Your Enquiry</label>
+        <textarea id="message" rows="4"
+                  placeholder="Describe your enquiry"></textarea>
+
+        <button type="button">Submit Enquiry</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <h3>Campus Services Centre</h3>
+    <p>Learn Better • Work Smarter • Grow Together</p>
+    <p>© 2026 Campus Connect | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
+
+Style.css
+
+/* CSS Box Model */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #26364a;
+    background-color: #eef3f8;
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    color: white;
+    padding: 32px 20px;
+    background: linear-gradient(120deg, #173b63, #287b91);
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 8px;
+}
+
+.tagline {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    background-color: #102b47;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #287b91;
+}
+
+main {
+    width: 92%;
+    max-width: 1150px;
+    margin: 25px auto;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 25px;
+    background-color: white;
+    border: 1px solid #d4e0eb;
+    border-radius: 14px;
+}
+
+.hero-box {
+    padding: 25px;
+    text-align: center;
+    color: #173b63;
+    background-color: #dceeff;
+    border: 2px solid #c4dff4;
+    border-radius: 12px;
+}
+
+.hero-box span {
+    font-size: 50px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 10px;
+    background-color: #168566;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 28px;
+    margin-top: 25px;
+    background-color: white;
+    border: 1px solid #d5e0eb;
+    border-radius: 12px;
+}
+
+.section h2 {
+    color: #173b63;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #168566;
+}
+
+/* Service cards demonstrate the box model */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.service-card {
+    width: 100%;
+    min-height: 390px;
+    padding: 24px;
+    margin: 0;
+    border: 2px solid #d5e0eb;
+    border-radius: 12px;
+    background-color: #f8fbfe;
+}
+
+.service-card h3 {
+    color: #168566;
+    font-size: 21px;
+}
+
+.service-card p {
+    color: #43536a;
+}
+
+.service-card li {
+    margin-bottom: 7px;
+}
+
+.service-card:hover {
+    border-color: #168566;
+    box-shadow: 0 6px 18px #173b6318;
+}
+
+.icon {
+    font-size: 42px;
+    padding: 10px;
+}
+
+.service-link {
+    display: inline-block;
+    padding: 9px 14px;
+    margin-top: 8px;
+    border: 1px solid #168566;
+    border-radius: 6px;
+    color: #168566;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.service-link:hover {
+    color: white;
+    background-color: #168566;
+}
+
+/* Additional facility boxes */
+
+.facility-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.facility {
+    padding: 20px;
+    border-left: 5px solid #287b91;
+    background-color: #f0f6fb;
+    border-radius: 7px;
+}
+
+.facility h3 {
+    margin-top: 0;
+    color: #173b63;
+}
+
+/* Benefits section */
+
+.benefits {
+    background-color: #e7f4f0;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.benefit-grid div {
+    padding: 18px;
+    border: 1px solid #c3e2d7;
+    border-radius: 9px;
+    background-color: white;
+}
+
+/* Contact form */
+
+.contact form {
+    max-width: 800px;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #b9c8d8;
+    border-radius: 6px;
+    font: inherit;
+    background-color: #fbfdff;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #287b91;
+}
+
+button {
+    padding: 12px 22px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    background-color: #173b63;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #287b91;
+}
+
+footer {
+    padding: 25px;
+    margin-top: 30px;
+    text-align: center;
+    color: white;
+    background-color: #102b47;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .cards,
+    .facility-list,
+    .benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section,
+    .hero {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
