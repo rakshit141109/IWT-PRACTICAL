@@ -1,0 +1,33 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Program: 
+1. Client-Server Architecture:
+• Definition: It’s a model where two main components communicate:
+o Client → The user’s device/browser (e.g., Chrome, Edge, Firefox) that requests data or
+services.
+o Server → A machine or program that stores, processes, and provides data/services.
+• How it works:
+1. 2. 3. A client (browser) sends a request to the server (e.g., typing www.google.com).
+The server processes the request (looks up data, runs logic, etc.).
+The server sends back a response (HTML, CSS, JS, JSON, images, etc.).
+4. The browser displays the response to the user.
+• Key Points:
+o Communication usually happens using the HTTP/HTTPS protocol.
+o Clients initiate communication; servers respond.
+2. Observation of HTTP Requests and Responses using Browser Developer Tools:
+1. Request Observations:
+• Request Method: Example: GET (fetch data), POST (send data), PUT, DELETE.
+• Request URL:
+o The exact resource being requested (e.g., https://example.com/style.css).
+• Request Headers:
+o Information sent from client to server (e.g., User-Agent, Accept, Content-Type).
+• Query Parameters / Payload: 2. Response Observations:
+For forms, we see data sent with the request.
+• Status Code:
+o 200 OK → Successful
+o 404 Not Found → Resource missing
+o 500 Internal Server Error → Server issue
+• Response Headers: Metadata like Content-Type: text/html, Cache-Control, Set-
+Cookie.
+3• Response Body: The actual content (HTML, JSON, CSS, image, etc.).
+• Size of Response: How large the data file is (KB/MB).
+• Timing: How long it took for request + response.
